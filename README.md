@@ -1,6 +1,6 @@
-# Integração com o SAP: API e robô web em Python
+# Integração com o SAP: API e robô web resiliente em Python
 
-Os dados saem do SAP por API e viram planilha e painel. Os pedidos entram no SAP por um robô web.
+Os dados saem do SAP por API e viram planilha e painel. Os pedidos entram no SAP por um robô web resiliente.
 
 O acesso gratuito de teste permite consultar pela API, mas não gravar. Por isso o projeto tem duas partes.
 
@@ -26,13 +26,13 @@ O acesso gratuito de teste permite consultar pela API, mas não gravar. Por isso
 
 **Tecnologias:** Python, OData, openpyxl, pytest, React e TypeScript.
 
-## 2. Robô web
+## 2. Robô web resiliente
 
 [![Assistir ao vídeo do robô](imagens/capa_video_robo.jpg)](https://paulovictor75.github.io/sap-integracao-demo/#robo)
 
 **[Assistir ao vídeo (1min20)](https://paulovictor75.github.io/sap-integracao-demo/#robo)**
 
-- **Robô resiliente:** confere cada campo e tenta até 3 vezes. Se o erro continua, registra o motivo, salva a imagem da tela e segue para o próximo pedido.
+- **Não quebra com erro:** confere cada campo e tenta até 3 vezes. Se o erro continua, registra o motivo, salva a imagem da tela e segue para o próximo pedido.
 - **Proteção contra pedido duplicado:** marca a linha antes de gravar. Se algo cair no meio, ela fica para conferência e não é reenviada.
 - **Teste com 53 linhas:** 39 pedidos criados e 14 separados com o motivo, a maioria com erros colocados de propósito.
 - **Segurança:** login automático, com usuário e senha no cofre do Windows, fora do código.
