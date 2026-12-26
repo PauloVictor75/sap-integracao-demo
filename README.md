@@ -4,13 +4,15 @@ Os dados saem do SAP por API e viram planilha e painel. Os pedidos entram no SAP
 
 O acesso gratuito de teste permite consultar pela API, mas não gravar. Por isso o projeto tem duas partes.
 
+**[Abrir a página com os vídeos](https://paulovictor75.github.io/sap-integracao-demo/)**
+
 > Este repositório é só a demonstração, com vídeos e imagens. O código fica em um repositório privado.
 
 ## 1. API + painel
 
-[![Assistir ao vídeo da API](imagens/capa_video_api.jpg)](videos/video_1_api.mp4)
+[![Assistir ao vídeo da API](imagens/capa_video_api.jpg)](https://paulovictor75.github.io/sap-integracao-demo/#api)
 
-**[Assistir ao vídeo (1min17)](videos/video_1_api.mp4)**
+**[Assistir ao vídeo (1min17)](https://paulovictor75.github.io/sap-integracao-demo/#api)**
 
 - **Integração por API (OData):** um comando baixa 12.481 registros de nove tipos de dados, como pedidos, estoque, compras e faturas.
 - **Planilha pronta para uso:** cada tipo de dado fica organizado no Excel.
@@ -26,9 +28,9 @@ O acesso gratuito de teste permite consultar pela API, mas não gravar. Por isso
 
 ## 2. Robô web
 
-[![Assistir ao vídeo do robô](imagens/capa_video_robo.jpg)](videos/video_2_robo.mp4)
+[![Assistir ao vídeo do robô](imagens/capa_video_robo.jpg)](https://paulovictor75.github.io/sap-integracao-demo/#robo)
 
-**[Assistir ao vídeo (1min20)](videos/video_2_robo.mp4)**
+**[Assistir ao vídeo (1min20)](https://paulovictor75.github.io/sap-integracao-demo/#robo)**
 
 - **Robô resiliente:** confere cada campo e tenta até 3 vezes. Se o erro continua, registra o motivo, salva a imagem da tela e segue para o próximo pedido.
 - **Proteção contra pedido duplicado:** marca a linha antes de gravar. Se algo cair no meio, ela fica para conferência e não é reenviada.
